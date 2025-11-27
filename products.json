@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "name": "Red Kurti",
+        "price": 499,
+        "image": "img/kurti1.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Black Abaya",
+        "price": 1499,
+        "image": "img/abaya.jpg"
+    }
+]
